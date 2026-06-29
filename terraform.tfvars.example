@@ -1,0 +1,7 @@
+# Rename this file to terraform.tfvars and fill in your details
+proxmox_api_url = "https://192.168.1.100:8006/api2/json"
+pm_user         = "root@pam"
+pm_password     = "your-secure-password"
+target_node     = "pve"
+
+# Note: This is just an example, you need to setup your url, user, password and node.
